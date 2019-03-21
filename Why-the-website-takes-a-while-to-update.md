@@ -2,7 +2,7 @@ Whether you are editing a page, or updating your profile, you want that informat
 
 When you make a change, expect it to take up to an hour to appear on the website. The website runs through a series of "builds," where all the content, profiles, and other data are assembled and put online. If your change was made after the last build, then it won't show up immediately. You can [always check the status of the website and builds here](https://beta.csumb.edu/status).
 
-##Technical nitty-gritty
+## Technical nitty-gritty
 
 If you really want to know why the campus website works this way, follow me. The campus website is actually made up of lots of different sources of data:
 
